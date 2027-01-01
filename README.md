@@ -49,3 +49,7 @@ http.HandleFunc("/auth/callback", func(w http.ResponseWriter, r *http.Request) {
 - `Revoke(ctx, token)` и `LogoutURL(idToken, postLogoutURL, state)` — выход.
 - `BackchannelHandler(fn)` — если для приложения настроен OIDC back-channel logout: Inno-ID сообщает,
   что сессия человека закончилась.
+
+## Лицензия
+
+[MIT](LICENSE)
